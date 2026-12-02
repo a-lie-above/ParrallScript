@@ -8,3 +8,7 @@ If someone finds an actual use for this, cool.
 Also the language is absolutely horrible :)
 
 Good luck!
+
+
+
+(Actually, you might be able to make it easier to read and put it in a game editor or something.)
