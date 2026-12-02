@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"read",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"read",
+  "parent":{
+    "name":"parallscript",
+    "path":"parallscript.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

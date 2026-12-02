@@ -1,0 +1,10 @@
+{
+  "FolderOrderSettings":[
+    {"name":"room","order":7,"path":"folders/room.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"parsedvdtest_obj","order":10,"path":"objects/parsedvdtest_obj/parsedvdtest_obj.yy",},
+    {"name":"read","order":9,"path":"scripts/read/read.yy",},
+    {"name":"tsprite_spr","order":11,"path":"sprites/tsprite_spr/tsprite_spr.yy",},
+  ],
+}
